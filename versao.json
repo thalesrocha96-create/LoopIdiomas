@@ -4,12 +4,12 @@
   "mensagem": "Atualize o LoopIdiomas para continuar estudando.",
   "link": "",
   "mensagens": [
-    {"id":"nova-versao-1-0-70","titulo":"Nova versão disponível! 🎉","texto":"Vá à Play Store e faça a atualização para continuar usando o Lingua Loop na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-26"},
-    {"id":"nova-versao-1-0-67","titulo":"Nova versão disponível! 🎉","texto":"Vá à Play Store e faça a atualização para continuar usando o Lingua Loop na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-25"},
-    {"id":"nova-versao-1-0-65","titulo":"Nova versão disponível! 🎉","texto":"**Vá à Play Store e faça a atualização** para continuar usando o Lingua Loop na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-25"},
-    {"id":"boas-vindas-testadores","titulo":"Bem-vindo ao Lingua Loop! 💛","texto":"É um prazer ter você aqui! Estamos na fase de testes e o aplicativo está evoluindo com a sua ajuda. Obrigado por fazer parte dessa jornada. Watch. Learn. Repeat. 💛","data":"2026-12-25"},
-    { "titulo": "Bem-vindo ao Lingua Loop!", "texto": "Marque as palavras que você já sabe e salve expressões para praticar." },
-    {"id": "natal-2026", "titulo": "Feliz Natal! 🎄", "texto": "Obrigado por fazer parte do Lingua Loop! Estamos em fase de testes e cada dia o aplicativo fica melhor com a sua ajuda. Watch. Learn. Repeat. 💛", "data": "2026-12-25"},
-    {"id":"teste-cartao-2026-12-25","titulo":"Novidade no Lingua Loop! 🎉","texto":"Estamos na fase de testes e o aplicativo está evoluindo com a sua ajuda. Obrigado por fazer parte! Watch. Learn. Repeat. 💛","data":"2026-12-25"}
+    {"id":"nova-versao-1-0-70","titulo":"Nova versão disponível! 🎉","texto":"Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-26"},
+    {"id":"nova-versao-1-0-67","titulo":"Nova versão disponível! 🎉","texto":"Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-25"},
+    {"id":"nova-versao-1-0-65","titulo":"Nova versão disponível! 🎉","texto":"Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-25"},
+    {"id":"boas-vindas-testadores","titulo":"Bem-vindo ao LoopIdiomas! 💛","texto":"É um prazer ter você aqui! Estamos na fase de testes e o aplicativo está evoluindo com a sua ajuda. Obrigado por fazer parte dessa jornada. Watch. Learn. Repeat. 💛","data":"2026-12-25"},
+    { "titulo": "Bem-vindo ao LoopIdiomas!", "texto": "Marque as palavras que você já sabe e salve expressões para praticar." },
+    {"id": "natal-2026", "titulo": "Feliz Natal! 🎄", "texto": "Obrigado por fazer parte do LoopIdiomas! Estamos em fase de testes e cada dia o aplicativo fica melhor com a sua ajuda. Watch. Learn. Repeat. 💛", "data": "2026-12-25"},
+    {"id":"teste-cartao-2026-12-25","titulo":"Novidade no LoopIdiomas! 🎉","texto":"Estamos na fase de testes e o aplicativo está evoluindo com a sua ajuda. Obrigado por fazer parte! Watch. Learn. Repeat. 💛","data":"2026-12-25"}
   ]
 }

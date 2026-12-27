@@ -1,18 +1,17 @@
-![Lingua Loop](Banner%20Lingua%20Loop.webp)
-# Lingua Loop — Watch. Learn. Repeat.
+# LoopIdiomas — Watch. Learn. Repeat.
 
-Aprenda idiomas assistindo aos vídeos que você já ama no YouTube.
+Aprenda idiomas assistindo a vídeos com transcrição sincronizada e tradução.
 
-## O que o Lingua Loop faz
-- 📺 YouTube dentro do aplicativo, com sua conta, inscrições e playlists
-- 📝 Transcrição sincronizada que acompanha quem está falando, palavra por palavra
-- 🇧🇷 Tradução linha a linha para o seu idioma
-- 🔁 Toque numa frase para ouvir de novo quantas vezes quiser
-- ✅ Marque palavras e expressões que você já sabe e veja seu Known % subir
-- 🃏 Baralho de revisão espaçada para nunca esquecer o vocabulário
-- 📊 Palavras e expressões que mais se repetem em cada vídeo
-- 🤖 Loop, sua assistente de IA que conhece o vídeo que você está vendo
-  
+## O que o LoopIdiomas faz
+- Transcrição sincronizada que acompanha quem está falando, palavra por palavra
+- Tradução frase a frase para o seu idioma
+- Toque numa frase para ouvir de novo quantas vezes quiser
+- Marque palavras e expressões que você já sabe e veja seu Known % subir
+- Revisão espaçada para não esquecer o vocabulário
+- Palavras e expressões que mais se repetem em cada vídeo
+- Loop, sua assistente de IA que conhece o vídeo que você está vendo
+- Até 10 abas de vídeo abertas, sem perder o lugar
+
 ## Contato
 Feedback e suporte: Lingualoop5@gmail.com
 

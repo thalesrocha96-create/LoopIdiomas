@@ -1,9 +1,10 @@
 {
   "versaoMinima": "0.10.58",
-  "versaoAtual": "1.0.70",
+  "versaoAtual": "1.0.72",
   "mensagem": "Atualize o LoopIdiomas para continuar estudando.",
   "link": "",
   "mensagens": [
+        {"id":"nova-versao-1-0-72","titulo":"Nova versão disponível! 🎉","texto":"Obrigado por fazer parte do LoopIdiomas! 💛 Atualizamos o nome e preparamos melhorias para você. É o mesmo aplicativo, com a mesma conta e todo o seu vocabulário guardado. Vá até a Play Store e atualize para continuar estudando. E lembre-se: um pouquinho todos os dias faz toda a diferença. Watch. Learn. Repeat. 💛","data":"2026-12-27"},
     {"id":"nova-versao-1-0-70","titulo":"Nova versão disponível! 🎉","texto":"Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-26"},
     {"id":"nova-versao-1-0-67","titulo":"Nova versão disponível! 🎉","texto":"Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-25"},
     {"id":"nova-versao-1-0-65","titulo":"Nova versão disponível! 🎉","texto":"Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-25"},
@@ -13,3 +14,4 @@
     {"id":"teste-cartao-2026-12-25","titulo":"Novidade no LoopIdiomas! 🎉","texto":"Estamos na fase de testes e o aplicativo está evoluindo com a sua ajuda. Obrigado por fazer parte! Watch. Learn. Repeat. 💛","data":"2026-12-25"}
   ]
 }
+        

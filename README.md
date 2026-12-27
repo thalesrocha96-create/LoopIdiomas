@@ -1,3 +1,5 @@
+![LoopIdiomas](banner-loopidiomas.png)
+
 # LoopIdiomas — Watch. Learn. Repeat.
 
 Aprenda idiomas assistindo a vídeos com transcrição sincronizada e tradução.

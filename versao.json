@@ -1,19 +1,156 @@
 {
   "versaoMinima": "0.10.58",
   "versaoAtual": "1.0.78",
-  "mensagem": "Atualize o LoopIdiomas para continuar estudando.",
+  "mensagem": {
+    "pt": "Atualize o LoopIdiomas para continuar estudando.",
+    "en": "Update LoopIdiomas to keep studying.",
+    "es": "Actualiza LoopIdiomas para seguir estudiando.",
+    "it": "Aggiorna LoopIdiomas per continuare a studiare.",
+    "fr": "Mettez à jour LoopIdiomas pour continuer à étudier."
+  },
   "link": "",
   "mensagens": [
-    {"id":"nova-versao-1-0-78","titulo":"Nova versão disponível! 🎉","texto":"Obrigado por fazer parte do LoopIdiomas! 💛 Preparamos esta atualização com carinho: refinamos o botão de login do YouTube com todo o carinho, para deixar sua entrada ainda mais simples, leve e do seu jeitinho. Vá até a Play Store e atualize para continuar estudando. Um pouquinho todos os dias faz toda a diferença. Watch. Learn. Repeat. 💛","data":"2026-12-29"},
-    {"id":"nova-versao-1-0-77","titulo":"Nova versão disponível! 🎉","texto":"Obrigado por fazer parte do LoopIdiomas! 💛 Preparamos esta atualização com carinho: cuidamos do login com o YouTube e do botão de ativar e desativar, para deixar tudo mais simples e do seu jeitinho. Vá até a Play Store e atualize para continuar estudando. Um pouquinho todos os dias faz toda a diferença. Watch. Learn. Repeat. 💛","data":"2026-12-29"},
-    {"id":"nova-versao-1-0-75","titulo":"Nova versão disponível! 🎉","texto":"Obrigado por fazer parte do LoopIdiomas! 💛 Agora você pode marcar phrasal verbs e expressões idiomáticas, marcar o que já sabe nos Salvos e fechar recados já lidos. Vá até a Play Store e atualize para continuar estudando. Um pouquinho todos os dias faz toda a diferença. Watch. Learn. Repeat. 💛","data":"2026-12-27"},     {"id":"nova-versao-1-0-73","titulo":"Nova versão disponível! 🎉","texto":"Obrigado por fazer parte do LoopIdiomas! 💛 Preparamos melhorias nos modos de estudo para você aprender ainda melhor. Vá até a Play Store e atualize para continuar estudando. E lembre-se: um pouquinho todos os dias faz toda a diferença. Watch. Learn. Repeat. 💛","data":"2026-12-27"},
-        {"id":"nova-versao-1-0-72","titulo":"Nova versão disponível! 🎉","texto":"Obrigado por fazer parte do LoopIdiomas! 💛 Atualizamos o nome e preparamos melhorias para você. É o mesmo aplicativo, com a mesma conta e todo o seu vocabulário guardado. Vá até a Play Store e atualize para continuar estudando. E lembre-se: um pouquinho todos os dias faz toda a diferença. Watch. Learn. Repeat. 💛","data":"2026-12-27"},
-    {"id":"nova-versao-1-0-70","titulo":"Nova versão disponível! 🎉","texto":"Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-26"},
-    {"id":"nova-versao-1-0-67","titulo":"Nova versão disponível! 🎉","texto":"Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-25"},
-    {"id":"nova-versao-1-0-65","titulo":"Nova versão disponível! 🎉","texto":"Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛","data":"2026-12-25"},
-    {"id":"boas-vindas-testadores","titulo":"Bem-vindo ao LoopIdiomas! 💛","texto":"É um prazer ter você aqui! Estamos na fase de testes e o aplicativo está evoluindo com a sua ajuda. Obrigado por fazer parte dessa jornada. Watch. Learn. Repeat. 💛","data":"2026-12-25"},
-    { "titulo": "Bem-vindo ao LoopIdiomas!", "texto": "Marque as palavras que você já sabe e salve expressões para praticar." },
-    {"id": "natal-2026", "titulo": "Feliz Natal! 🎄", "texto": "Obrigado por fazer parte do LoopIdiomas! Estamos em fase de testes e cada dia o aplicativo fica melhor com a sua ajuda. Watch. Learn. Repeat. 💛", "data": "2026-12-25"},
-    {"id":"teste-cartao-2026-12-25","titulo":"Novidade no LoopIdiomas! 🎉","texto":"Estamos na fase de testes e o aplicativo está evoluindo com a sua ajuda. Obrigado por fazer parte! Watch. Learn. Repeat. 💛","data":"2026-12-25"}
+    {
+      "id": "nova-versao-1-0-78",
+      "titulo": {
+        "pt": "Nova versão disponível! 🎉",
+        "en": "New version available! 🎉",
+        "es": "¡Nueva versión disponible! 🎉",
+        "it": "Nuova versione disponibile! 🎉",
+        "fr": "Nouvelle version disponible ! 🎉"
+      },
+      "texto": {
+        "pt": "Obrigado por fazer parte do LoopIdiomas! 💛 Preparamos esta atualização com carinho: refinamos o botão de login do YouTube com todo o carinho, para deixar sua entrada ainda mais simples, leve e do seu jeitinho. Vá até a Play Store e atualize para continuar estudando. Um pouquinho todos os dias faz toda a diferença. Watch. Learn. Repeat. 💛",
+        "en": "Thank you for being part of LoopIdiomas! 💛 We prepared this update with care: we refined the YouTube login button to make signing in even simpler and lighter. Go to the Play Store and update to keep studying. A little every day makes all the difference. Watch. Learn. Repeat. 💛",
+        "es": "¡Gracias por ser parte de LoopIdiomas! 💛 Preparamos esta actualización con cariño: refinamos el botón de inicio de sesión de YouTube para que entrar sea aún más simple y ligero. Ve a Play Store y actualiza para seguir estudiando. Un poquito cada día hace toda la diferencia. Watch. Learn. Repeat. 💛",
+        "it": "Grazie per far parte di LoopIdiomas! 💛 Abbiamo preparato questo aggiornamento con cura: abbiamo perfezionato il pulsante di accesso a YouTube per rendere l'ingresso ancora più semplice e leggero. Vai su Play Store e aggiorna per continuare a studiare. Un po' ogni giorno fa tutta la differenza. Watch. Learn. Repeat. 💛",
+        "fr": "Merci de faire partie de LoopIdiomas ! 💛 Nous avons préparé cette mise à jour avec soin : nous avons affiné le bouton de connexion YouTube pour rendre votre accès encore plus simple et léger. Allez sur le Play Store et mettez à jour pour continuer à étudier. Un petit peu chaque jour fait toute la différence. Watch. Learn. Repeat. 💛"
+      },
+      "data": "2026-12-29"
+    },
+    {
+      "id": "nova-versao-1-0-77",
+      "titulo": {
+        "pt": "Nova versão disponível! 🎉",
+        "en": "New version available! 🎉",
+        "es": "¡Nueva versión disponible! 🎉",
+        "it": "Nuova versione disponibile! 🎉",
+        "fr": "Nouvelle version disponible ! 🎉"
+      },
+      "texto": {
+        "pt": "Obrigado por fazer parte do LoopIdiomas! 💛 Preparamos esta atualização com carinho: cuidamos do login com o YouTube e do botão de ativar e desativar, para deixar tudo mais simples e do seu jeitinho. Vá até a Play Store e atualize para continuar estudando. Um pouquinho todos os dias faz toda a diferença. Watch. Learn. Repeat. 💛",
+        "en": "Thank you for being part of LoopIdiomas! 💛 We prepared this update with care: we improved YouTube sign-in and the on/off toggle to keep everything simple. Go to the Play Store and update to keep studying. A little every day makes all the difference. Watch. Learn. Repeat. 💛",
+        "es": "¡Gracias por ser parte de LoopIdiomas! 💛 Preparamos esta actualización con cariño: mejoramos el inicio de sesión de YouTube y el botón de activar y desactivar. Ve a Play Store y actualiza para seguir estudiando. Un poquito cada día hace toda la diferencia. Watch. Learn. Repeat. 💛",
+        "it": "Grazie per far parte di LoopIdiomas! 💛 Abbiamo preparato questo aggiornamento con cura: abbiamo migliorato l'accesso a YouTube e il pulsante di attivazione/disattivazione. Vai su Play Store e aggiorna per continuare a studiare. Un po' ogni giorno fa tutta la differenza. Watch. Learn. Repeat. 💛",
+        "fr": "Merci de faire partie de LoopIdiomas ! 💛 Nous avons préparé cette mise à jour avec soin : nous avons amélioré la connexion YouTube et le bouton activer/désactiver. Allez sur le Play Store et mettez à jour pour continuer à étudier. Un petit peu chaque jour fait toute la différence. Watch. Learn. Repeat. 💛"
+      },
+      "data": "2026-12-29"
+    },
+    {
+      "id": "nova-versao-1-0-75",
+      "titulo": {
+        "pt": "Nova versão disponível! 🎉",
+        "en": "New version available! 🎉",
+        "es": "¡Nueva versión disponible! 🎉",
+        "it": "Nuova versione disponibile! 🎉",
+        "fr": "Nouvelle version disponible ! 🎉"
+      },
+      "texto": {
+        "pt": "Obrigado por fazer parte do LoopIdiomas! 💛 Agora você pode marcar phrasal verbs e expressões idiomáticas, marcar o que já sabe nos Salvos e fechar recados já lidos. Vá até a Play Store e atualize para continuar estudando. Um pouquinho todos os dias faz toda a diferença. Watch. Learn. Repeat. 💛",
+        "en": "Thank you for being part of LoopIdiomas! 💛 Now you can mark phrasal verbs and idiomatic expressions, mark what you already know in Saved, and close notices you have read. Go to the Play Store and update to keep studying. A little every day makes all the difference. Watch. Learn. Repeat. 💛",
+        "es": "¡Gracias por ser parte de LoopIdiomas! 💛 Ahora puedes marcar phrasal verbs y expresiones idiomáticas, marcar lo que ya sabes en Guardados y cerrar avisos leídos. Ve a Play Store y actualiza para seguir estudiando. Un poquito cada día hace toda la diferencia. Watch. Learn. Repeat. 💛",
+        "it": "Grazie per far parte di LoopIdiomas! 💛 Ora puoi segnare phrasal verbs ed espressioni idiomatiche, segnare ciò che sai già nei Salvati e chiudere gli avvisi letti. Vai su Play Store e aggiorna per continuare a studiare. Un po' ogni giorno fa tutta la differenza. Watch. Learn. Repeat. 💛",
+        "fr": "Merci de faire partie de LoopIdiomas ! 💛 Vous pouvez maintenant marquer les phrasal verbs et expressions idiomatiques, marquer ce que vous savez dans Enregistrés et fermer les avis lus. Allez sur le Play Store et mettez à jour pour continuer à étudier. Un petit peu chaque jour fait toute la différence. Watch. Learn. Repeat. 💛"
+      },
+      "data": "2026-12-27"
+    },
+    {
+      "id": "nova-versao-1-0-73",
+      "titulo": {
+        "pt": "Nova versão disponível! 🎉",
+        "en": "New version available! 🎉",
+        "es": "¡Nueva versión disponible! 🎉",
+        "it": "Nuova versione disponibile! 🎉",
+        "fr": "Nouvelle version disponible ! 🎉"
+      },
+      "texto": {
+        "pt": "Obrigado por fazer parte do LoopIdiomas! 💛 Preparamos melhorias nos modos de estudo para você aprender ainda melhor. Vá até a Play Store e atualize para continuar estudando. Um pouquinho todos os dias faz toda a diferença. Watch. Learn. Repeat. 💛",
+        "en": "Thank you for being part of LoopIdiomas! 💛 We improved the study modes so you can learn even better. Go to the Play Store and update to keep studying. A little every day makes all the difference. Watch. Learn. Repeat. 💛",
+        "es": "¡Gracias por ser parte de LoopIdiomas! 💛 Mejoramos los modos de estudio para que aprendas aún mejor. Ve a Play Store y actualiza para seguir estudiando. Un poquito cada día hace toda la diferencia. Watch. Learn. Repeat. 💛",
+        "it": "Grazie per far parte di LoopIdiomas! 💛 Abbiamo migliorato le modalità di studio per farti imparare ancora meglio. Vai su Play Store e aggiorna per continuare a studiare. Un po' ogni giorno fa tutta la differenza. Watch. Learn. Repeat. 💛",
+        "fr": "Merci de faire partie de LoopIdiomas ! 💛 Nous avons amélioré les modes d'étude pour vous aider à apprendre encore mieux. Allez sur le Play Store et mettez à jour pour continuer à étudier. Un petit peu chaque jour fait toute la différence. Watch. Learn. Repeat. 💛"
+      },
+      "data": "2026-12-27"
+    },
+    {
+      "id": "nova-versao-1-0-72",
+      "titulo": {
+        "pt": "Nova versão disponível! 🎉",
+        "en": "New version available! 🎉",
+        "es": "¡Nueva versión disponible! 🎉",
+        "it": "Nuova versione disponibile! 🎉",
+        "fr": "Nouvelle version disponible ! 🎉"
+      },
+      "texto": {
+        "pt": "Obrigado por fazer parte do LoopIdiomas! 💛 Atualizamos o nome e preparamos melhorias para você. É o mesmo aplicativo, com a mesma conta e todo o seu vocabulário guardado. Vá até a Play Store e atualize para continuar estudando. Um pouquinho todos os dias faz toda a diferença. Watch. Learn. Repeat. 💛",
+        "en": "Thank you for being part of LoopIdiomas! 💛 We updated the name and prepared improvements for you. It is the same app, with the same account and all your vocabulary saved. Go to the Play Store and update to keep studying. A little every day makes all the difference. Watch. Learn. Repeat. 💛",
+        "es": "¡Gracias por ser parte de LoopIdiomas! 💛 Actualizamos el nombre y preparamos mejoras para ti. Es la misma aplicación, con la misma cuenta y todo tu vocabulario guardado. Ve a Play Store y actualiza para seguir estudiando. Un poquito cada día hace toda la diferencia. Watch. Learn. Repeat. 💛",
+        "it": "Grazie per far parte di LoopIdiomas! 💛 Abbiamo aggiornato il nome e preparato miglioramenti per te. È la stessa app, con lo stesso account e tutto il tuo vocabolario salvato. Vai su Play Store e aggiorna per continuare a studiare. Un po' ogni giorno fa tutta la differenza. Watch. Learn. Repeat. 💛",
+        "fr": "Merci de faire partie de LoopIdiomas ! 💛 Nous avons mis à jour le nom et préparé des améliorations. C'est la même application, avec le même compte et tout votre vocabulaire conservé. Allez sur le Play Store et mettez à jour pour continuer à étudier. Un petit peu chaque jour fait toute la différence. Watch. Learn. Repeat. 💛"
+      },
+      "data": "2026-12-27"
+    },
+    {
+      "id": "boas-vindas-testadores",
+      "titulo": {
+        "pt": "Bem-vindo ao LoopIdiomas! 💛",
+        "en": "Welcome to LoopIdiomas! 💛",
+        "es": "¡Bienvenido a LoopIdiomas! 💛",
+        "it": "Benvenuto su LoopIdiomas! 💛",
+        "fr": "Bienvenue sur LoopIdiomas ! 💛"
+      },
+      "texto": {
+        "pt": "É um prazer ter você aqui! Estamos na fase de testes e o aplicativo está evoluindo com a sua ajuda. Obrigado por fazer parte dessa jornada. Watch. Learn. Repeat. 💛",
+        "en": "It is a pleasure to have you here! We are in the testing phase and the app is evolving with your help. Thank you for being part of this journey. Watch. Learn. Repeat. 💛",
+        "es": "¡Es un placer tenerte aquí! Estamos en fase de pruebas y la aplicación evoluciona con tu ayuda. Gracias por ser parte de este camino. Watch. Learn. Repeat. 💛",
+        "it": "È un piacere averti qui! Siamo in fase di test e l'app sta evolvendo con il tuo aiuto. Grazie per far parte di questo percorso. Watch. Learn. Repeat. 💛",
+        "fr": "C'est un plaisir de vous avoir ici ! Nous sommes en phase de test et l'application évolue avec votre aide. Merci de faire partie de cette aventure. Watch. Learn. Repeat. 💛"
+      },
+      "data": "2026-12-25"
+    },
+    {
+      "id": "nova-versao-1-0-70",
+      "titulo": "Nova versão disponível! 🎉",
+      "texto": "Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛",
+      "data": "2026-12-26"
+    },
+    {
+      "id": "nova-versao-1-0-67",
+      "titulo": "Nova versão disponível! 🎉",
+      "texto": "Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛",
+      "data": "2026-12-25"
+    },
+    {
+      "id": "nova-versao-1-0-65",
+      "titulo": "Nova versão disponível! 🎉",
+      "texto": "Vá à Play Store e faça a atualização para continuar usando o LoopIdiomas na versão mais nova. Watch. Learn. Repeat. 💛",
+      "data": "2026-12-25"
+    },
+    {
+      "titulo": "Bem-vindo ao LoopIdiomas!",
+      "texto": "Marque as palavras que você já sabe e salve expressões para praticar."
+    },
+    {
+      "id": "natal-2026",
+      "titulo": "Feliz Natal! 🎄",
+      "texto": "Obrigado por fazer parte do LoopIdiomas! Estamos em fase de testes e cada dia o aplicativo fica melhor com a sua ajuda. Watch. Learn. Repeat. 💛",
+      "data": "2026-12-25"
+    },
+    {
+      "id": "teste-cartao-2026-12-25",
+      "titulo": "Novidade no LoopIdiomas! 🎉",
+      "texto": "Estamos na fase de testes e o aplicativo está evoluindo com a sua ajuda. Obrigado por fazer parte! Watch. Learn. Repeat. 💛",
+      "data": "2026-12-25"
+    }
   ]
 }

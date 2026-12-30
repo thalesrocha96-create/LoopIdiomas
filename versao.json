@@ -1,6 +1,6 @@
 {
   "versaoMinima": "0.10.58",
-  "versaoAtual": "1.0.78",
+  "versaoAtual": "1.0.79",
   "mensagem": {
     "pt": "Atualize o LoopIdiomas para continuar estudando.",
     "en": "Update LoopIdiomas to keep studying.",
@@ -10,6 +10,24 @@
   },
   "link": "",
   "mensagens": [
+        {
+      "id": "nova-versao-1-0-79",
+      "titulo": {
+        "pt": "Nova versão disponível! 🎉",
+        "en": "New version available! 🎉",
+        "es": "¡Nueva versión disponible! 🎉",
+        "it": "Nuova versione disponibile! 🎉",
+        "fr": "Nouvelle version disponible ! 🎉"
+      },
+      "texto": {
+        "pt": "Obrigado por fazer parte do LoopIdiomas! 💛 Preparamos esta atualização com carinho: os avisos agora chegam no seu idioma, ficam guardados no menu fixo e você recebe um aviso por versão. Atualize o aplicativo na Play Store e continue estudando um pouquinho todos os dias. Watch, Learn, Repeat! 📚✨",
+        "en": "Thank you for being part of LoopIdiomas! 💛 We prepared this update with care: notices now arrive in your language, stay saved in the fixed menu, and you receive one notice per version. Update the app on the Play Store and keep studying a little every day. Watch, Learn, Repeat! 📚✨",
+        "es": "¡Gracias por ser parte de LoopIdiomas! 💛 Preparamos esta actualización con cariño: los avisos ahora llegan en tu idioma, quedan guardados en el menú fijo y recibes un aviso por versión. Actualiza la aplicación en Play Store y sigue estudiando un poco todos los días. Watch, Learn, Repeat! 📚✨",
+        "it": "Grazie per far parte di LoopIdiomas! 💛 Abbiamo preparato questo aggiornamento con cura: gli avvisi ora arrivano nella tua lingua, restano salvati nel menu fisso e ricevi un avviso per versione. Aggiorna l'app su Play Store e continua a studiare un po' ogni giorno. Watch, Learn, Repeat! 📚✨",
+        "fr": "Merci de faire partie de LoopIdiomas ! 💛 Nous avons préparé cette mise à jour avec soin : les avis arrivent désormais dans votre langue, restent enregistrés dans le menu fixe et vous recevez un avis par version. Mettez à jour l'application sur le Play Store et continuez à étudier un peu chaque jour. Watch, Learn, Repeat! 📚✨"
+      },
+      "data": "2026-12-30"
+    },
     {
       "id": "nova-versao-1-0-78",
       "titulo": {

@@ -1,6 +1,6 @@
 {
   "versaoMinima": "0.10.58",
-  "versaoAtual": "1.0.79",
+  "versaoAtual": "1.0.81",
   "mensagem": {
     "pt": "Atualize o LoopIdiomas para continuar estudando.",
     "en": "Update LoopIdiomas to keep studying.",
@@ -9,7 +9,7 @@
     "fr": "Mettez à jour LoopIdiomas pour continuer à étudier."
   },
   "link": "",
-  "mensagens": [
+  "mensagens": [ { "id": "nova-versao-1-0-81", "titulo": { "pt": "Hey! Nova versão disponível, baixe agora! 🎉", "en": "Hey! A new version is available, download it now! 🎉", "es": "¡Hey! Nueva versión disponible, ¡descárgala ahora! 🎉", "it": "Hey! Nuova versione disponibile, scaricala ora! 🎉", "fr": "Hey ! Nouvelle version disponible, téléchargez-la maintenant ! 🎉" }, "texto": { "pt": "Obrigado por contribuir com seus feedbacks! 💛 Fizemos ajustes com carinho a partir do que vocês nos contaram. Atualize o LoopIdiomas na Play Store e continue estudando!", "en": "Thank you for contributing with your feedback! 💛 We made careful adjustments based on what you told us. Update LoopIdiomas on the Play Store and keep studying!", "es": "¡Gracias por contribuir con tus comentarios! 💛 Hicimos ajustes con cariño a partir de lo que nos contaste. Actualiza LoopIdiomas en Play Store y sigue estudiando!", "it": "Grazie per aver contribuito con i tuoi feedback! 💛 Abbiamo apportato modifiche con cura in base a ciò che ci hai raccontato. Aggiorna LoopIdiomas su Play Store e continua a studiare!", "fr": "Merci d'avoir contribué avec vos retours ! 💛 Nous avons apporté des ajustements avec soin à partir de ce que vous nous avez dit. Mettez à jour LoopIdiomas sur le Play Store et continuez à étudier !" }, "data": "2026-12-30" },
         {
       "id": "nova-versao-1-0-79",
       "titulo": {
